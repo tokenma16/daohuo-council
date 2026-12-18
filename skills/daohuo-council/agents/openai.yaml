@@ -1,0 +1,4 @@
+interface:
+  display_name: "盗火议会 · AI 决策评审团"
+  short_description: "给你的 AI 装一座元老院。用 26 种思考方法找盲点，选出明天能试的一步。"
+  default_prompt: "请用 $daohuo-council 评审我拿不准的选择，指出最强的反对意见和下一步值得验证的事。"
