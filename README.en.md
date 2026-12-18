@@ -1,10 +1,10 @@
 <h1 align="center">Daohuo Council</h1>
 
-<p align="center"><a href="https://www.tokenma.site/?work=daohuo#work">By TokenMa</a> · <a href="README.md">中文</a> · <a href="docs/daohuo-council.zip?raw=true">Get the skill</a> · <a href="docs/daohuo-council.txt?raw=true">TXT</a></p>
+<p align="center"><a href="https://www.tokenma.site/?work=daohuo#work">AI for tough decisions · TokenMa</a><br><a href="README.md">中文</a> · <a href="docs/daohuo-council.zip?raw=true">Get the skill</a> · <a href="docs/daohuo-council.txt?raw=true">TXT</a></p>
 
 <h2 align="center">500 signups. 3 leads.<br>Four weekends. Which one first?</h2>
 
-<p align="center">Job seekers want to try my résumé tool for free. Factories want a price for my quoting tool. Who gets a reply first?<br><strong>Ask your AI to challenge your choice and write two offers for a paid trial.</strong></p>
+<p align="center">Job seekers want to try my résumé tool for free. Three factories asked for a price on my quoting tool. Nobody has paid. Who gets a reply tonight?<br><strong>Let AI weigh both ideas from six angles and draft two messages to see who would pay.</strong></p>
 
 <p align="center"><strong><a href="https://tokenma16.github.io/daohuo-council/#en">▶ Try the demo</a></strong> · <a href="#compare-my-two-projects">My two projects</a> · <a href="#six-decisions">Six cases</a></p>
 
@@ -38,6 +38,8 @@ Three inquiries might mean one buyer. Still leaning toward the factories?
 
 **The strongest objection**　A résumé may be a one-off purchase. A single buyer who requests quotes every week could be more valuable. Urgency and repeat demand are different tests.
 
+**Test both offers before you build**　Offer the job seeker a fixed price for tonight’s interview prep. Tomorrow, give the factory a price for one draft quote. If either accepts, do the work by hand. Time it and ask when they’ll need it again.
+
 <details>
 <summary><strong>See the two paid trial offers</strong></summary>
 
@@ -51,7 +53,7 @@ Three inquiries might mean one buyer. Still leaning toward the factories?
 
 </details>
 
-> If the job seeker pays and the buyer stays out of reach, start with résumés. If purchasing sends a second paid batch, reserve the next weekend for quotes. If neither commits, hold off on building.
+> **What would change my mind?**　If the job seeker pays and you still can’t reach the person who approves purchases, start with résumés. If the factory pays for a second batch, save the next weekend for quotes. If neither commits, hold off on building.
 
 ## Compare my two projects
 
@@ -84,13 +86,13 @@ what would change your pick?
 
 The web page uses prewritten responses. Take the prompt to your own AI to review a real decision.
 
-## How the senate works
+## How the council reviews your decision
 
 Greek debate and the Roman Senate inspired Daohuo Council. TokenMa gave each thinker a seat for a particular question the others might miss, one that could change your mind.
 
-A table spanning more than two millennia, from the [Laozi](https://plato.stanford.edu/entries/laozi/) and [Shakespeare](https://www.folger.edu/explore/shakespeares-life/) to [Feynman](https://www.feynmanlectures.caltech.edu/I_89.html) and [Karpathy](https://karpathy.ai/). The questions are TokenMa’s interpretations.
+The table spans more than two millennia, from [Laozi](https://plato.stanford.edu/entries/laozi/) and [Shakespeare](https://www.folger.edu/explore/shakespeares-life/) to [Feynman](https://www.feynmanlectures.caltech.edu/I_89.html) and [Karpathy](https://karpathy.ai/). The questions are TokenMa’s interpretations.
 
-Three rounds. Each perspective makes a case, challenges another and helps design a test. You get the strongest objection and the next step. You decide.
+**Three rounds.** First, consider each perspective on its own. Then let opposing views challenge each other. You leave with the strongest objection, a small test and a clear reason to change course. The decision is yours.
 
 **Meet the default six**
 
@@ -568,16 +570,20 @@ instructions.
 
 Keep an existing installation intact by trying a fresh project. The version under `skills/` selects perspectives to fit the question. The ZIP and TXT above start with the six in the illustration.
 
-### What happens
+## What to expect from a review
 
-1. **Frame the choice.** Separate what you know, what you infer and what still needs testing.
+1. **Weigh the options independently.** Each perspective starts with the same information and separates facts, inferences, assumptions and open questions.
 2. **Challenge the strongest case.** Compare perspectives and check whether they rely on the same unverified source.
-3. **Make a call you can revisit.** Keep the strongest dissent, an explicit reason to change course and a small next step.
+3. **Decide what to test.** Keep the strongest dissent. Pick one small step and name the result that would change your mind.
 
 The [26 perspectives](skills/daohuo-council/references/seats.md) are AI simulations inspired by thinking methods. No named person participates or endorses the result. A single model can make the same mistake from several angles. The reference text is in Chinese. Ask the skill to answer in your language.
 
 The skill folder contains plain text and UI metadata. It requires no extra persona packs. Your AI provider's data handling and fees still apply. Remove private information before sharing a case.
 
 [See the rehearsal case](examples/rehearsal.md) · [See the author's workspace decision](examples/workbench.md) · [Why share it?](examples/opening.md) (Chinese)
+
+**Why Daohuo?** Daohuo means “stealing fire.” I named the council after the story of Prometheus bringing fire to people. A good question can travel just as far. I hope you’ll remember it the next time you face a tough decision, even without AI.
+
+— [TokenMa](https://www.tokenma.site/)
 
 If it changed your next move, **star this repo** so you can find it before the next big decision.
