@@ -6,7 +6,7 @@
 
 <p align="center">求职者想免费试用我的简历助手，工厂想知道报价工具卖多少钱。两边都没付钱。今晚你先回谁？<br><strong>让你的 AI 先替反方说话，再写两条能发给客户的试单消息。</strong></p>
 
-<p align="center"><strong><a href="#项目取舍">▶ 免安装体验</a></strong> · <a href="#比较我的两个项目">比较我的两个项目</a> · <a href="#六个场景">六个场景</a></p>
+<p align="center"><strong><a href="https://tokenma16.github.io/daohuo-council/#zh">▶ 免安装体验</a></strong> · <a href="#比较我的两个项目">比较我的两个项目</a> · <a href="#六个场景">六个场景</a></p>
 
 <p align="center"><a name="roundtable"></a><a href="#老子"><img src="docs/portraits/laozi.jpg" align="top" width="16%" alt="老子"></a><a href="#纳瓦尔"><img src="docs/portraits/naval.jpg" align="top" width="16%" alt="纳瓦尔"></a><a href="#莎士比亚"><img src="docs/portraits/shakespeare.jpg" align="top" width="16%" alt="莎士比亚"></a><a href="#乔布斯"><img src="docs/portraits/jobs.jpg" align="top" width="16%" alt="乔布斯"></a><br><a href="#费曼"><img src="docs/portraits/feynman.jpg" align="top" width="32%" alt="费曼"></a><a href="#卡帕西"><img src="docs/portraits/karpathy.jpg" align="top" width="32%" alt="卡帕西"></a><br><a href="#纳瓦尔">纳瓦尔</a> · <a href="#莎士比亚">莎士比亚</a> · <a href="#乔布斯">乔布斯</a> · <a href="#卡帕西">卡帕西</a> · <a href="#费曼">费曼</a> · <a href="#老子">老子</a><br><strong>点人像看六席怎么问</strong>　<a href="#按我的问题换人">我来换人</a></p>
 
@@ -76,7 +76,7 @@ A 收到的真实反馈是____，B 收到的是____。
 
 ## 互动圆桌
 
-上面的两条回信可以直接展开。想换人、带入自己的问题或试算投资假设，下载仓库 ZIP，解压后用浏览器打开 `docs/index.html`。不需要安装或提供密钥。
+打开[互动圆桌](https://tokenma16.github.io/daohuo-council/#zh)，换一位评审，带入你自己的问题，或改几个数字看看投资判断会不会变。无需下载、安装或填写 API 密钥。若页面打不开，可直接展开上方两封回信，或解压仓库 ZIP 后打开 `docs/index.html`。
 
 网页里的回信都已预写。复制你选的提问，交给常用的 AI，才能评审自己的问题。
 

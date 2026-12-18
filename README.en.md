@@ -6,7 +6,7 @@
 
 <p align="center">Job seekers want to try my résumé tool for free. Factories want a price for my quoting tool. Who gets a reply first?<br><strong>Ask your AI to challenge your choice and write two offers for a paid trial.</strong></p>
 
-<p align="center"><strong><a href="#pick-a-project">▶ Try the demo</a></strong> · <a href="#compare-my-two-projects">My two projects</a> · <a href="#six-decisions">Six cases</a></p>
+<p align="center"><strong><a href="https://tokenma16.github.io/daohuo-council/#en">▶ Try the demo</a></strong> · <a href="#compare-my-two-projects">My two projects</a> · <a href="#six-decisions">Six cases</a></p>
 
 <p align="center"><a name="roundtable"></a><a href="#laozi"><img src="docs/portraits/laozi.en.jpg" align="top" width="16%" alt="Laozi"></a><a href="#naval-ravikant"><img src="docs/portraits/naval.en.jpg" align="top" width="16%" alt="Naval Ravikant"></a><a href="#william-shakespeare"><img src="docs/portraits/shakespeare.en.jpg" align="top" width="16%" alt="William Shakespeare"></a><a href="#steve-jobs"><img src="docs/portraits/jobs.en.jpg" align="top" width="16%" alt="Steve Jobs"></a><br><a href="#richard-feynman"><img src="docs/portraits/feynman.en.jpg" align="top" width="32%" alt="Richard Feynman"></a><a href="#andrej-karpathy"><img src="docs/portraits/karpathy.en.jpg" align="top" width="32%" alt="Andrej Karpathy"></a><br><a href="#naval-ravikant">Naval&nbsp;Ravikant</a> · <a href="#william-shakespeare">William&nbsp;Shakespeare</a> · <a href="#steve-jobs">Steve&nbsp;Jobs</a> · <a href="#andrej-karpathy">Andrej&nbsp;Karpathy</a> · <a href="#richard-feynman">Richard&nbsp;Feynman</a> · <a href="#laozi">Laozi</a><br><strong>Click a face for a question</strong>　<a href="#change-seats">Change seats</a></p>
 
@@ -80,7 +80,7 @@ what would change your pick?
 
 ## Interactive table
 
-Expand the two replies above to play here. To change seats, work on your own question or try the calculators, download the repository ZIP and open `docs/index.html` after extraction. No installation or API key required.
+[Open the interactive table](https://tokenma16.github.io/daohuo-council/#en) to swap a seat, bring your own question or see how a change in the numbers affects an investment decision. No download, installation or API key required. If the page won’t load, expand the two replies above or unzip the repository and open `docs/index.html`.
 
 The web page uses prewritten responses. Take the prompt to your own AI to review a real decision.
 
